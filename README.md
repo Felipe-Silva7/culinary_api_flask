@@ -1,22 +1,22 @@
-# 🍳 Culinary API - Flask & Firestore
+# Culinary API - Flask & Firestore
 
 API RESTful para gerenciamento de **receitas culinárias**, desenvolvida com **Python**, **Flask** e **Google Firestore**.  
 O projeto foi estruturado seguindo **boas práticas de arquitetura de software**, aplicando o padrão **MVC+S (Model-View-Controller + Service)** e o design pattern **Application Factory**, garantindo escalabilidade e organização do código.
 
 A API está hospedada e disponível na plataforma **Render**.
 
-📄 [Apresentação da API (PDF)](Construindo APIs escaláveis com Flask, Firestore e Render.pdf)
+[Apresentação da API (PDF)](Construindo APIs escaláveis com Flask, Firestore e Render.pdf)
 
 
 ---
 
-## 🚀 Live Demo
+## Live Demo
 
 - **URL Base:** [https://culinary-api-flask.onrender.com](https://culinary-api-flask.onrender.com)
 
 ---
 
-## ✨ Principais Features
+## Principais Features
 
 - **CRUD Completo** → Criar, Ler, Atualizar (parcial) e Deletar receitas.  
 - **Arquitetura RESTful** → Endpoints padronizados conforme convenções REST.  
@@ -28,7 +28,7 @@ A API está hospedada e disponível na plataforma **Render**.
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **Backend:** Python 3.10, Flask  
 - **Banco de Dados:** Google Firestore  
@@ -39,7 +39,7 @@ A API está hospedada e disponível na plataforma **Render**.
 
 ---
 
-## 🔧 Como Executar Localmente
+## Como Executar Localmente
 
 ### Pré-requisitos
 
@@ -80,11 +80,11 @@ A API está hospedada e disponível na plataforma **Render**.
    python run.py
    ```
 
-➡️ A API estará disponível em: [http://127.0.0.1:5000](http://127.0.0.1:5000)
+A API estará disponível em: [http://127.0.0.1:5000](http://127.0.0.1:5000)
 
 ---
 
-## 🧪 Como Testar a API (Postman)
+## Como Testar a API (Postman)
 
 1. Crie uma **Collection** no Postman.  
 2. Defina a variável `baseUrl` na aba **Variables** como:
@@ -144,7 +144,7 @@ A API está hospedada e disponível na plataforma **Render**.
 
 ---
 
-## 📂 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 ├── app/
@@ -157,4 +157,4 @@ A API está hospedada e disponível na plataforma **Render**.
 └── run.py                  # Ponto de entrada da aplicação
 ```
 
-👨‍💻 Desenvolvido por - **Antônio Felipe** – [@Felipe-Silva7](https://github.com/Felipe-Silva7)
+Desenvolvido por - **Antônio Felipe** – [@Felipe-Silva7](https://github.com/Felipe-Silva7)
